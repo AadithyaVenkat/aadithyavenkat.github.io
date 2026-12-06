@@ -107,10 +107,6 @@
     summary { cursor: pointer; color: var(--accent); min-height: 40px; align-content: center; width: fit-content; }
     details[open] summary { margin-bottom: 6px; }
     details[open] .closed-label, details:not([open]) .open-label { display: none; }
-    .earlier-roles { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
-    .earlier-roles ul { padding-left: 17px; color: var(--secondary); font-size: 13.5px; }
-    .earlier-roles li + li { margin-top: 8px; }
-    .earlier-roles li::marker { color: var(--accent); }
     .two-col { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
     .project { margin: 0; padding: 0; border: 0; }
     .project p { color: var(--secondary); font-size: 13.5px; margin-top: 6px; }
@@ -270,13 +266,32 @@
             <li>Built automatic SFP detection and configuration for IoT platforms, including tri-speed auto-negotiation, LED support, and CLI vendor information.</li>
           </ul>
         </article>
-        <details class="earlier-roles">
-          <summary><span class="closed-label">Earlier internships (Midmark, SSN Wireless Lab)</span><span class="open-label">Hide earlier internships</span></summary>
-          <ul>
-            <li><strong>Midmark Corporation</strong> &middot; Applied &amp; Research Technologies Intern (Jun &ndash; Sep 2018, Versailles, OH) &mdash; Built a C# Windows BLE telemetry tool and modeled RTLS distance-vs-RSSI accuracy in Python.</li>
-            <li><strong>SSN Wireless Lab</strong> &middot; Software Research Intern (Dec 2016 &ndash; Jul 2017, Chennai, India) &mdash; Built smart-bicycle IoT nodes (Arduino/ESP8266, environmental sensors, GPS/GSM anti-theft alerts) with a companion Android app.</li>
+        <article>
+          <div class="job-head">
+            <span class="logo-slot" aria-hidden="true"><span class="org-badge">MID</span></span>
+            <div>
+              <h3>Midmark Corporation</h3>
+              <p class="job-role">Applied &amp; Research Technologies Intern</p>
+              <p class="meta">Jun 2018 &ndash; Sep 2018 &middot; Versailles, OH</p>
+            </div>
+          </div>
+          <ul class="highlights">
+            <li>Built a C# Windows BLE telemetry tool and modeled real-time locating system distance-vs-RSSI accuracy in Python.</li>
           </ul>
-        </details>
+        </article>
+        <article>
+          <div class="job-head">
+            <span class="logo-slot" aria-hidden="true"><span class="org-badge">SSN</span></span>
+            <div>
+              <h3>SSN Wireless Lab</h3>
+              <p class="job-role">Software Research Intern</p>
+              <p class="meta">Dec 2016 &ndash; Jul 2017 &middot; Chennai, India</p>
+            </div>
+          </div>
+          <ul class="highlights">
+            <li>Developed smart-bicycle IoT nodes with Arduino/ESP8266, environmental sensors, GPS/GSM anti-theft alerts, and a companion Android app.</li>
+          </ul>
+        </article>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
